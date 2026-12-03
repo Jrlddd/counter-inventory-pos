@@ -1,0 +1,25 @@
+# Rust
+/target
+
+# Node and Vite
+/node_modules
+/.vite
+
+# Vite build output and dev server hot file
+/public/build
+/public/hot
+
+# Vite SSR bundle
+/bootstrap/ssr
+
+# Local environment
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+/.aws/
+/.codex/
+/.cargo/config.local.toml
+/.playwright-mcp/
